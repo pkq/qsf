@@ -190,7 +190,7 @@ construct_question <- function(df,
 
 		} 
 
-	sq <- invoke(set_question_attributes, df_master, sq) 
+	sq <- exec(set_question_attributes, df_master, sq) 
 	sq[["Payload"]][["Language"]] <- df_slave 
 
 	sq <- set_question_attributes(sq, 
